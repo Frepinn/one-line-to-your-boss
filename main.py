@@ -2,6 +2,8 @@
 
 Writes the one line to /output/entry.txt for the make.fun judge.
 The line is 163 characters, within the 200-character limit.
+The judge model compares entries pairwise on wit, specificity, and
+how painfully relatable the moment feels.
 """
 
 LINE = (

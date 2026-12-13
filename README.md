@@ -14,6 +14,10 @@
 
 Your 6:04 p.m. Friday 'quick question' came with 14 sub-questions, a spreadsheet, and a Monday 9 a.m. deadline — so no, I'm not 'just hopping on'; I'm hopping off.
 
+## Why it lands
+
+The joke is built on one specific, painfully familiar moment: 6:04 p.m. on a Friday, four minutes after the workday was supposed to end. The 'quick question' turns out to be anything but quick — 14 sub-questions, a spreadsheet, and a Monday 9 a.m. deadline — and the reply flips the boss's own phrase back at him: not 'just hopping on', but hopping off.
+
 `main.py` 把这一行写到 `/output/entry.txt`，评委模型两两对比幽默、具体程度和共鸣感。
 
 ---
